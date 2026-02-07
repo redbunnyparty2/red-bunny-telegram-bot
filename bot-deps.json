@@ -1,0 +1,16 @@
+{
+  "name": "red-bunny-telegram-bot",
+  "version": "1.0.0",
+  "description": "Red Bunny Telegram Bot - Admin Commands",
+  "main": "red-bunny-bot-configured.js",
+  "scripts": {
+    "start": "node red-bunny-bot-configured.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
